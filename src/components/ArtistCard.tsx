@@ -1,6 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Artist } from "@/data/artists";
-import { getCountryFlag, getCategoryColor } from "@/lib/utils";
+import { getCountryFlag, getCategoryColor, getYouTubeThumbnail } from "@/lib/utils";
 import CategoryBadge from "./CategoryBadge";
 
 interface ArtistCardProps {
@@ -10,6 +11,7 @@ interface ArtistCardProps {
 
 export default function ArtistCard({ artist, index }: ArtistCardProps) {
   const gradientClass = getCategoryColor(artist.category);
+  const hasThumbnail = artist.videoId !== "";
 
   return (
     <Link
@@ -17,20 +19,35 @@ export default function ArtistCard({ artist, index }: ArtistCardProps) {
       className="group relative flex flex-col overflow-hidden rounded-2xl bg-surface border border-border hover:border-accent/40 transition-all duration-300 hover:shadow-xl hover:shadow-accent/5 hover:-translate-y-1 opacity-0 animate-fade-in-up"
       style={{ animationDelay: `${Math.min(index * 50, 500)}ms` }}
     >
-      <div
-        className={`relative h-32 bg-gradient-to-br ${gradientClass} overflow-hidden`}
-      >
-        <div className="absolute inset-0 bg-black/20" />
-        <div className="absolute inset-0 flex items-center justify-center">
-          <span
-            className="text-5xl font-bold text-white/30 select-none group-hover:scale-110 transition-transform duration-300"
-            style={{ textShadow: "0 2px 10px rgba(0,0,0,0.3)" }}
-          >
-            {artist.name.charAt(0)}
-          </span>
-        </div>
+      <div className="relative h-40 overflow-hidden">
+        {hasThumbnail ? (
+          <Image
+            src={getYouTubeThumbnail(artist.videoId)}
+            alt={artist.name}
+            fill
+            className="object-cover group-hover:scale-105 transition-transform duration-500"
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          />
+        ) : (
+          <div
+            className={`absolute inset-0 bg-gradient-to-br ${gradientClass}`}
+          />
+        )}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+
+        {!hasThumbnail && (
+          <div className="absolute inset-0 flex items-center justify-center">
+            <span
+              className="text-5xl font-bold text-white/30 select-none group-hover:scale-110 transition-transform duration-300"
+              style={{ textShadow: "0 2px 10px rgba(0,0,0,0.3)" }}
+            >
+              {artist.name.charAt(0)}
+            </span>
+          </div>
+        )}
+
         <div className="absolute top-3 right-3">
-          <span className="inline-flex items-center gap-1 rounded-full bg-black/40 backdrop-blur-sm px-2.5 py-1 text-xs font-medium text-white">
+          <span className="inline-flex items-center gap-1 rounded-full bg-black/50 backdrop-blur-sm px-2.5 py-1 text-xs font-medium text-white">
             {getCountryFlag(artist.country)} {artist.country}
           </span>
         </div>

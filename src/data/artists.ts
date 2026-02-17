@@ -15,6 +15,7 @@ export interface Artist {
   youtubeUrl: string;
   youtubeHandle: string;
   featuredVideo: string;
+  videoId: string;
   imageColor: string;
 }
 
@@ -39,6 +40,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@BayashiTV",
     youtubeHandle: "@BayashiTV",
     featuredVideo: "All Bayashi's videos in 2023 | MUKBANG | COOKING | ASMR",
+    videoId: "PTUilb4nITk",
     imageColor: "#e74c3c",
   },
   {
@@ -53,6 +55,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@ZachChoi",
     youtubeHandle: "@ZachChoi",
     featuredVideo: "MOST POPULAR FOOD FOR ASMR with STEPHANIE SOO",
+    videoId: "fQjBZ46b_j0",
     imageColor: "#e67e22",
   },
   {
@@ -67,6 +70,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@DONA_dona",
     youtubeHandle: "@DONA_dona",
     featuredVideo: "ASMR RAINBOW FOOD PARTY",
+    videoId: "sdQGq0iMYwY",
     imageColor: "#ff6b9d",
   },
   {
@@ -82,6 +86,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@JaneASMR",
     featuredVideo:
       "ASMR RAINBOW CREPE CAKE, EDIBLE SPOON, MACARON, NERDS ROPE JELLY",
+    videoId: "FAJfzwpRthk",
     imageColor: "#ff85a2",
   },
   {
@@ -96,6 +101,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@HongyuASMR",
     youtubeHandle: "@HongyuASMR",
     featuredVideo: "MOST POPULAR FOOD FOR ASMR RAINBOW PARTY POPPING BOBA",
+    videoId: "Pkq-cUcbvU0",
     imageColor: "#f39c12",
   },
   {
@@ -111,6 +117,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@SIOASMR",
     featuredVideo:
       "ASMR MUKBANG | GALAXY HONEY JELLY CANDY RECIPE Desserts",
+    videoId: "RG5kCFIRoCs",
     imageColor: "#9b59b6",
   },
   {
@@ -126,6 +133,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@HunniBeeASMR",
     featuredVideo:
       "ASMR EDIBLE CHAMPAGNE BOTTLE, SPOONS, HAIR BRUSH, POPPING BOBA",
+    videoId: "iclVFYvZiEY",
     imageColor: "#f1c40f",
   },
   {
@@ -141,6 +149,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@SASASMR",
     featuredVideo:
       "ASMR HONEYCOMB (Extremely STICKY Satisfying EATING SOUNDS)",
+    videoId: "6mfOHbXbhTY",
     imageColor: "#e74c3c",
   },
   {
@@ -156,6 +165,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@KimAndLizASMR",
     featuredVideo:
       "ASMR FAVORITE CHOCOLATE DESSERT RACE! GIANT CHOCOLATE MARSHMALLOWS",
+    videoId: "uLH4A0aUbEE",
     imageColor: "#8b4513",
   },
 
@@ -172,6 +182,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@RhiaOfficial",
     youtubeHandle: "@RhiaOfficial",
     featuredVideo: "Most Satisfying Video Ever",
+    videoId: "",
     imageColor: "#1abc9c",
   },
   {
@@ -186,6 +197,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@IceCreamRolls",
     youtubeHandle: "@IceCreamRolls",
     featuredVideo: "Ice Cream Rolls Compilation",
+    videoId: "MmSJpEF2PX4",
     imageColor: "#3498db",
   },
   {
@@ -200,6 +212,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@SandTagious",
     youtubeHandle: "@SandTagious",
     featuredVideo: "Very Satisfying Kinetic Sand Cutting and Scooping Video",
+    videoId: "Zg6-K5bl50E",
     imageColor: "#2ecc71",
   },
   {
@@ -214,6 +227,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@VitoASMR",
     youtubeHandle: "@VitoASMR",
     featuredVideo: "ASMR 99.99% of You Will SLEEP",
+    videoId: "jIBgB7JCVR0",
     imageColor: "#2980b9",
   },
   {
@@ -228,6 +242,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@ASMRBakery",
     youtubeHandle: "@ASMRBakery",
     featuredVideo: "The Ultimate Tapping ASMR 3 Hours (No Talking)",
+    videoId: "IlJYaR2D7GU",
     imageColor: "#16a085",
   },
   {
@@ -242,6 +257,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@ASMRSurge",
     youtubeHandle: "@ASMRSurge",
     featuredVideo: "ASMR Soap Carving",
+    videoId: "",
     imageColor: "#27ae60",
   },
 
@@ -259,6 +275,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@GibiASMR",
     featuredVideo:
       "Fastest ASMR | Dentist, Eye, Cranial Nerve, Sleep Clinic",
+    videoId: "EEF0pg9hSpQ",
     imageColor: "#8e44ad",
   },
   {
@@ -273,6 +290,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@JojosASMR",
     youtubeHandle: "@JojosASMR",
     featuredVideo: "1,000 TRIGGERS WITH FRIENDS! (The Epic Collab!)",
+    videoId: "zCt8yUVu38A",
     imageColor: "#9b59b6",
   },
   {
@@ -287,6 +305,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@ASMRZeitgeist",
     youtubeHandle: "@ASMRZeitgeist",
     featuredVideo: "MEN OF ASMR – 29 Male ASMRtists",
+    videoId: "PeKYB4z6U2s",
     imageColor: "#6c3483",
   },
   {
@@ -301,6 +320,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@CoromoSara",
     youtubeHandle: "@CoromoSara",
     featuredVideo: "ASMR for Those Who Want to Sleep Soundly Now",
+    videoId: "vxo2o92Zc3o",
     imageColor: "#c39bd3",
   },
   {
@@ -315,6 +335,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@JocieBASMR",
     youtubeHandle: "@JocieBASMR",
     featuredVideo: "ASMR Friend Pampers You | Tingly Spa & Makeup",
+    videoId: "4b7jmxTKRZA",
     imageColor: "#a569bd",
   },
   {
@@ -329,6 +350,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@PpomoASMR",
     youtubeHandle: "@PpomoASMR",
     featuredVideo: "ASMR 15 Keyboards with Fast Typing for Studying & Work",
+    videoId: "UFg8QAN-yY8",
     imageColor: "#bb8fce",
   },
   {
@@ -343,6 +365,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@TingtingASMR",
     youtubeHandle: "@TingtingASMR",
     featuredVideo: "Sleep Recovery ~ 3 Hours of Hair Treatments",
+    videoId: "LOSuxsWu0ck",
     imageColor: "#7d3c98",
   },
   {
@@ -357,6 +380,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@ASMRDarling",
     youtubeHandle: "@ASMRDarling",
     featuredVideo: "ASMR 20 Triggers To Help You Sleep",
+    videoId: "",
     imageColor: "#d2b4de",
   },
   {
@@ -372,6 +396,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@GentleWhisperingASMR",
     featuredVideo:
       "Sleep-inducing Haircut ASMR | Shampoo | Page Flipping | Scissors",
+    videoId: "LuV7lEo2U48",
     imageColor: "#af7ac5",
   },
   {
@@ -387,6 +412,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@AnilCakmakASMR",
     featuredVideo:
       "AMAZING TRANSFORMATION | His First Haircut After Years",
+    videoId: "ArPMznSl_S4",
     imageColor: "#6c3483",
   },
   {
@@ -401,6 +427,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@KittyKlawASMR",
     youtubeHandle: "@KittyKlawASMR",
     featuredVideo: "ASMR 100 TRIGGERS in 8 minutes",
+    videoId: "d9eGp27jSRs",
     imageColor: "#e91e63",
   },
   {
@@ -415,6 +442,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@ChynauniqueASMR",
     youtubeHandle: "@ChynauniqueASMR",
     featuredVideo: "ASMR | Putting You To Sleep",
+    videoId: "",
     imageColor: "#ff69b4",
   },
   {
@@ -429,6 +457,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@LatteASMR",
     youtubeHandle: "@LatteASMR",
     featuredVideo: "School Nurse Lice Check ASMR",
+    videoId: "qM0TSldk5Ew",
     imageColor: "#d4a574",
   },
   {
@@ -443,6 +472,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@FrivolousFox",
     youtubeHandle: "@FrivolousFox",
     featuredVideo: "Kissing Your Screen [ASMR] ~ Glass Kisses Effect",
+    videoId: "jsEZgOxZZmY",
     imageColor: "#c0392b",
   },
   {
@@ -457,6 +487,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@FredsVoiceASMR",
     youtubeHandle: "@FredsVoiceASMR",
     featuredVideo: "Ultra Fast RAW Barbershop Razor Shave Sounds ASMR",
+    videoId: "WsHTkS9V1eU",
     imageColor: "#34495e",
   },
   {
@@ -471,6 +502,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@ASMRGlow",
     youtubeHandle: "@ASMRGlow",
     featuredVideo: "ASMR 50 Triggers for ~2H of Tingles",
+    videoId: "Tt7Tk0FUyBw",
     imageColor: "#8e44ad",
   },
   {
@@ -486,6 +518,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@CelainesASMR",
     featuredVideo:
       "ASMR The MOST Detailed Cranial Nerve Exam Doctor Roleplay",
+    videoId: "",
     imageColor: "#2c3e50",
   },
   {
@@ -500,6 +533,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@NanouASMR",
     youtubeHandle: "@NanouASMR",
     featuredVideo: "ASMR – MAKE-UP ARTIST does my MAKE-UP!",
+    videoId: "",
     imageColor: "#e74c3c",
   },
   {
@@ -514,6 +548,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@GracieK",
     youtubeHandle: "@GracieK",
     featuredVideo: "ASMR Plucking & Brushing Away Negative Energy",
+    videoId: "XMUuS_iMWO8",
     imageColor: "#1abc9c",
   },
   {
@@ -528,6 +563,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@edafoxxASMR",
     youtubeHandle: "@edafoxxASMR",
     featuredVideo: "ASMR Pink Makeup on Mannequin Head",
+    videoId: "8Oz2dADE1KU",
     imageColor: "#3498db",
   },
   {
@@ -543,6 +579,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@MoonlightCottageASMR",
     featuredVideo:
       "Wand Shop | ASMR Roleplay (Harry Potter & Ollivanders inspired)",
+    videoId: "8T5FeeNbCEQ",
     imageColor: "#f39c12",
   },
   {
@@ -557,6 +594,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@KarunaSatoriASMR",
     youtubeHandle: "@KarunaSatoriASMR",
     featuredVideo: "ASMR Mommy Cleans Your Ears",
+    videoId: "",
     imageColor: "#9b59b6",
   },
   {
@@ -571,6 +609,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@LunaBloomASMR",
     youtubeHandle: "@LunaBloomASMR",
     featuredVideo: "ASMR 1 or 2? (Eyes Closed) Personal Attention",
+    videoId: "FojxOZGo8vo",
     imageColor: "#5b2c6f",
   },
   {
@@ -585,6 +624,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@EphemeralRift",
     youtubeHandle: "@EphemeralRift",
     featuredVideo: "Sleep for the Sleepless ASMR",
+    videoId: "2WDphvKaL7w",
     imageColor: "#2c3e50",
   },
   {
@@ -599,6 +639,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@WhispersRedASMR",
     youtubeHandle: "@WhispersRedASMR",
     featuredVideo: "ASMR 3.5 HOURS Fabric Sounds NO TALKING",
+    videoId: "6HEuQHwctD4",
     imageColor: "#c0392b",
   },
 
@@ -616,6 +657,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@GoodnightMoon",
     featuredVideo:
       "Afternoon at the Herbologist's Greenhouse (ASMR)",
+    videoId: "A91Rgu13llU",
     imageColor: "#1a5276",
   },
   {
@@ -630,6 +672,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@ASMRChihun",
     youtubeHandle: "@ASMRChihun",
     featuredVideo: "ASMR Deep Relaxation Session",
+    videoId: "8le4k0h3w-c",
     imageColor: "#117a65",
   },
   {
@@ -644,6 +687,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@Hamzy",
     youtubeHandle: "@Hamzy",
     featuredVideo: "Korean Home Cooking Mukbang",
+    videoId: "",
     imageColor: "#d35400",
   },
 
@@ -660,6 +704,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@RaffyTaphyASMR",
     youtubeHandle: "@RaffyTaphyASMR",
     featuredVideo: "ASMR Tapping",
+    videoId: "DhtejBYCaOQ",
     imageColor: "#2ecc71",
   },
   {
@@ -675,6 +720,7 @@ export const artists: Artist[] = [
     youtubeHandle: "@RapunzelASMR",
     featuredVideo:
       "Twin Ear Cleaning That Will Make You Tingle 150%",
+    videoId: "6TEIf48JSd4",
     imageColor: "#f1c40f",
   },
   {
@@ -689,6 +735,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@DiddlyASMR",
     youtubeHandle: "@DiddlyASMR",
     featuredVideo: "ASMR but my bird gives you tingles",
+    videoId: "",
     imageColor: "#3498db",
   },
   {
@@ -703,6 +750,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@PJDreamsASMR",
     youtubeHandle: "@PJDreamsASMR",
     featuredVideo: "ASMR tingles up and down your back",
+    videoId: "",
     imageColor: "#1abc9c",
   },
   {
@@ -717,6 +765,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@StarlingASMR",
     youtubeHandle: "@StarlingASMR",
     featuredVideo: "ASMR The Most Realistic Hair Cut of Your Life",
+    videoId: "",
     imageColor: "#e74c3c",
   },
   {
@@ -731,6 +780,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@HeatherFeatherASMR",
     youtubeHandle: "@HeatherFeatherASMR",
     featuredVideo: "ASMR Ultimate Head and Scalp Massage Role Play",
+    videoId: "BzMWXnYua_w",
     imageColor: "#e67e22",
   },
   {
@@ -745,6 +795,7 @@ export const artists: Artist[] = [
     youtubeUrl: "https://www.youtube.com/@CatplantASMR",
     youtubeHandle: "@CatplantASMR",
     featuredVideo: "Soft Spoken Personal Attention ASMR",
+    videoId: "",
     imageColor: "#27ae60",
   },
 ];

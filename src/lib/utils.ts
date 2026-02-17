@@ -53,3 +53,10 @@ export function getCategoryBgColor(category: string): string {
 export function formatSubscribers(subs: string): string {
   return `${subs} subscribers`;
 }
+
+export function getYouTubeThumbnail(
+  videoId: string,
+  quality: "default" | "mqdefault" | "hqdefault" | "maxresdefault" = "hqdefault"
+): string {
+  return `https://i.ytimg.com/vi/${videoId}/${quality}.jpg`;
+}

@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import Link from "next/link";
 import { artists, getArtistBySlug, getRelatedArtists } from "@/data/artists";
-import { getCountryFlag, getCategoryColor } from "@/lib/utils";
+import { getCountryFlag, getCategoryColor, getYouTubeThumbnail } from "@/lib/utils";
 import CategoryBadge from "@/components/CategoryBadge";
 import ArtistCard from "@/components/ArtistCard";
 import type { Metadata } from "next";
@@ -37,18 +38,35 @@ export default async function ArtistPage({ params }: PageProps) {
 
   const relatedArtists = getRelatedArtists(artist, 3);
   const gradientClass = getCategoryColor(artist.category);
+  const hasThumbnail = artist.videoId !== "";
 
   return (
     <div>
       <div
-        className={`relative h-48 sm:h-64 bg-gradient-to-br ${gradientClass} overflow-hidden`}
+        className={`relative h-48 sm:h-64 overflow-hidden`}
       >
-        <div className="absolute inset-0 bg-black/30" />
-        <div className="absolute inset-0 flex items-center justify-center">
-          <span className="text-8xl sm:text-9xl font-bold text-white/20 select-none">
-            {artist.name.charAt(0)}
-          </span>
-        </div>
+        {hasThumbnail ? (
+          <Image
+            src={getYouTubeThumbnail(artist.videoId, "maxresdefault")}
+            alt={artist.name}
+            fill
+            className="object-cover"
+            sizes="100vw"
+            priority
+          />
+        ) : (
+          <div
+            className={`absolute inset-0 bg-gradient-to-br ${gradientClass}`}
+          />
+        )}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-black/10" />
+        {!hasThumbnail && (
+          <div className="absolute inset-0 flex items-center justify-center">
+            <span className="text-8xl sm:text-9xl font-bold text-white/20 select-none">
+              {artist.name.charAt(0)}
+            </span>
+          </div>
+        )}
       </div>
 
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
